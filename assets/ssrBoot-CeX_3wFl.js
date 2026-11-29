@@ -1,0 +1,1 @@
+import{V as t,X as e,O as s,af as n}from"./index-Bt12Q97j.js";function i(){const o=t(!1);return e(()=>{window.requestAnimationFrame(()=>{o.value=!0})}),{ssrBootStyles:s(()=>o.value?void 0:{transition:"none !important"}),isBooted:n(o)}}export{i as u};

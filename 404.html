@@ -7,7 +7,10 @@
     // The static host only serves index.html at the root: any other app path, such as a reloaded page, lands here.
     // The path is remembered for restoreRedirectedPath (src/utils/RedirectUtil.ts), which brings the app back to it.
     sessionStorage.setItem('redirectedPath', window.location.pathname + window.location.search + window.location.hash);
-    window.location.replace('/');
+
+    // The host lets browsers cache index.html for 10 minutes: after a deployment, a cached copy would load the previous
+    // build, whose chunks are gone. A unique URL always fetches the deployed index.html; the restored path replaces it.
+    window.location.replace('/?t=' + Date.now());
   </script>
 </head>
 <body>
