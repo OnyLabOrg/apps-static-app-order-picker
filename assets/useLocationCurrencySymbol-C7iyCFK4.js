@@ -1,0 +1,1 @@
+import{cM as c,N as n}from"./index-ChRW5Zqw.js";import{t as e}from"./PriceUtil-b8WVobYE.js";const s=()=>{const t=c();return n(()=>{var r;const o=(r=t.getCurrentLocation)==null?void 0:r.account.currency;return o===void 0?"":e(o)})};export{s as u};
