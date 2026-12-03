@@ -1,1 +1,0 @@
-import{cQ as o}from"./index-ChRW5Zqw.js";const i=(e,l=!1,n=!1)=>{if(e==null)return"";const s=Object.keys(o),c=`${s.join("|")}${l?`| ${s.join("| ")}`:""}`,r=new RegExp(`\\b(${c})\\b`,"g"),t=e.replace(r,a=>o[a.replace(" ","")]);return n?t.replaceAll(".00",""):t},p=e=>o[e]??e;export{i as d,p as t};

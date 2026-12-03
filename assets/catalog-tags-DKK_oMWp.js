@@ -1,1 +1,0 @@
-import{_ as o}from"./catalog-tags.vue_vue_type_script_setup_true_lang-CB5VV2QF.js";import"./VChip-Db6tG9fU.js";import"./index-ChRW5Zqw.js";import"./VSlideGroup-DZGyxdky.js";import"./VAvatar-DUpg_7G2.js";import"./VImg-Dk57odOp.js";import"./index-DqLIOXPF.js";export{o as default};
